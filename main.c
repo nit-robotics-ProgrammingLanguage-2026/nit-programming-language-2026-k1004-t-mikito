@@ -5,7 +5,7 @@ int main(void)
     int mat[3][3];
     int *ptr = &mat[0][0];
     int idx, row, col;
-    
+    /*9個の整数を順番に読み込んで、3×3の行列*/
     for (idx = 0; idx < 9; idx++)
     {
         scanf("%d", ptr + idx);
@@ -20,6 +20,7 @@ int main(void)
             printf(" ");
         }
       }
+      /*1行出力ごとに改行*/
         printf("\n");
     }
     
