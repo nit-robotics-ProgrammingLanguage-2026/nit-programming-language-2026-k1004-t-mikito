@@ -2,21 +2,26 @@
 
 int main(void)
 {
-    int x[3][3];
-    int *p = &x[0][0];
-    int a, b;
-    for (a = 0; a < 9; a++)
+    int mat[3][3];
+    int *ptr = &mat[0][0];
+    int idx, row, col;
+    
+    for (idx = 0; idx < 9; idx++)
     {
-        scanf("%d", p + a);
+        scanf("%d", ptr + idx);
     }
-    for (a = 0; a < 3; a++)
+    for (row = 0; row < 3; row++)
     {
-        for (b = 0; b < 3; b++)
+        for (col = 0; col < 3; col++)
         {
-            printf("%d", *(p + b * 3 + a));
-            if (b < 2) printf(" ");
+            printf("%d", mat[col][row]);
+            if (col < 2) 
+            {
+            printf(" ");
         }
+      }
         printf("\n");
     }
+    
     return 0;
 }
